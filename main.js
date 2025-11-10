@@ -20,7 +20,7 @@ function setup(){
 }
 
 function modelLoaded() {
-  console.log('PoseNet Is Initialized!');
+  console.log('PoseNet foi iniciado!');
 }
 
 function gotPoses(results){
